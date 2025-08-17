@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie WebApp</title>
+  <link rel="stylesheet" href="task.css" >
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">🍴 Foodie</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#" onclick="openPopup('loginPopup')">Login</a></li>
+      <li><a href="#" onclick="openPopup('signupPopup')">Signup</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>Welcome to Foodie WebApp</h1>
+    <p>Delicious food at your fingertips</p>
+  </header>
+
+  <!-- Food Menu -->
+  <main id="menu">
+    <!-- 22 Food Items -->
+    <div class="card"><img src="Cheese Burger.jpg"><h3>Cheese Burger</h3><p>Juicy grilled beef patty with fresh veggies and cheese.</p><button class="btn" onclick="orderFood('Cheese Burger')">Order Now</button></div>
+    <div class="card"><img src="Veggie Pizza.jpg"><h3>Veggie Pizza</h3><p>Loaded with mozzarella and fresh vegetables.</p><button class="btn" onclick="orderFood('Veggie Pizza')">Order Now</button></div>
+    <div class="card"><img src="Italian Pasta.jpg"><h3>Italian Pasta</h3><p>Authentic pasta tossed in creamy white sauce.</p><button class="btn" onclick="orderFood('Italian Pasta')">Order Now</button></div>
+    <div class="card"><img src="Ice Cream.jpg"><h3>Ice Cream</h3><p>Refreshing scoops of vanilla & chocolate ice cream.</p><button class="btn" onclick="orderFood('Ice Cream')">Order Now</button></div>
+    <div class="card"><img src="Pancakes.jpg"><h3>Pancakes</h3><p>Fluffy pancakes served with maple syrup.</p><button class="btn" onclick="orderFood('Pancakes')">Order Now</button></div>
+    <div class="card"><img src="Club Sandwich.jpg"><h3>Club Sandwich</h3><p>Triple layered sandwich with veggies and cheese.</p><button class="btn" onclick="orderFood('Club Sandwich')">Order Now</button></div>
+    <div class="card"><img src="Chicken Biryani.jpg"><h3>Chicken Biryani</h3><p>Spiced rice with marinated chicken and herbs.</p><button class="btn" onclick="orderFood('Chicken Biryani')">Order Now</button></div>
+    <div class="card"><img src="Sushi.jpg"><h3>Sushi</h3><p>Delicious rolls of fresh fish and rice.</p><button class="btn" onclick="orderFood('Sushi')">Order Now</button></div>
+    <div class="card"><img src="download.jpg"><h3>Green Salad</h3><p>Healthy salad with greens, olives, and dressing.</p><button class="btn" onclick="orderFood('Green Salad')">Order Now</button></div>
+    <div class="card"><img src="Tacos.jpg"><h3>Tacos</h3><p>Mexican tortillas stuffed with meat and veggies.</p><button class="btn" onclick="orderFood('Tacos')">Order Now</button></div>
+    <div class="card"><img src="Fried Rice.jpg"><h3>Fried Rice</h3><p>Stir-fried rice with veggies and soy sauce.</p><button class="btn" onclick="orderFood('Fried Rice')">Order Now</button></div>
+    <div class="card"><img src="Grilled Steak.jpg"><h3>Grilled Steak</h3><p>Juicy steak grilled to perfection.</p><button class="btn" onclick="orderFood('Grilled Steak')">Order Now</button></div>
+    <div class="card"><img src="Tomato Soup.jpg"><h3>Tomato Soup</h3><p>Hot creamy tomato soup with croutons.</p><button class="btn" onclick="orderFood('Tomato Soup')">Order Now</button></div>
+    <div class="card"><img src="Hot Dog.jpg"><h3>Hot Dog</h3><p>Classic American hot dog with mustard.</p><button class="btn" onclick="orderFood('Hot Dog')">Order Now</button></div>
+    <div class="card"><img src="Hakka Noodles.jpg"><h3>Hakka Noodles</h3><p>Chinese style stir fried noodles with veggies.</p><button class="btn" onclick="orderFood('Hakka Noodles')">Order Now</button></div>
+    <div class="card"><img src="French Fries.jpg"><h3>French Fries</h3><p>Crispy golden fries with ketchup.</p><button class="btn" onclick="orderFood('French Fries')">Order Now</button></div>
+    <div class="card"><img src="Donut.jpg"><h3>Donut</h3><p>Sweet glazed donuts with sprinkles.</p><button class="btn" onclick="orderFood('Donut')">Order Now</button></div>
+    <div class="card"><img src="Shawarma.jpg"><h3>Shawarma</h3><p>Middle Eastern wrap with chicken and sauces.</p><button class="btn" onclick="orderFood('Shawarma')">Order Now</button></div>
+    <div class="card"><img src="Dosa.jpg"><h3>Dosa</h3><p>South Indian crispy dosa with chutney.</p><button class="btn" onclick="orderFood('Dosa')">Order Now</button></div>
+    <div class="card"><img src="Chocolate Cake.jpg"><h3>Chocolate Cake</h3><p>Rich and moist chocolate layered cake.</p><button class="btn" onclick="orderFood('Chocolate Cake')">Order Now</button></div>
+    <div class="card"><img src="Milkshake.jpg"><h3>Milkshake</h3><p>Chilled chocolate milkshake with whipped cream.</p><button class="btn" onclick="orderFood('Milkshake')">Order Now</button></div>
+    <div class="card"><img src="Kebabs.jpg"><h3>Kebabs</h3><p>Spicy grilled kebabs served with chutney.</p><button class="btn" onclick="orderFood('Kebabs')">Order Now</button></div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Foodie WebApp | Made with ❤️</p>
+  </footer>
+
+  <!-- Login Popup -->
+  <div class="popup" id="loginPopup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup('loginPopup')">&times;</span>
+      <h2>Login</h2>
+      <input type="text" placeholder="Username"><br>
+      <input type="password" placeholder="Password"><br>
+      <button class="btn">Login</button>
+    </div>
+  </div>
+
+  <!-- Signup Popup -->
+  <div class="popup" id="signupPopup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup('signupPopup')">&times;</span>
+      <h2>Signup</h2>
+      <input type="text" placeholder="Full Name"><br>
+      <input type="email" placeholder="Email"><br>
+      <input type="password" placeholder="Password"><br>
+      <button class="btn">Signup</button>
+    </div>
+  </div>
+
+  <script>
+    // Order Food
+    function orderFood(item) {
+      alert("✅ You have ordered: " + item + "! Thank you for choosing Foodie WebApp 🍴");
+    }
+
+    // Open popup
+    function openPopup(id) {
+      document.getElementById(id).style.display = "flex";
+    }
+
+    // Close popup
+    function closePopup(id) {
+      document.getElementById(id).style.display = "none";
+    }
+  </script>
+</body>
+</html>
